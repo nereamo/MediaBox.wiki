@@ -30,5 +30,7 @@ https://github.com/nereamo/MediaBox.git
 ## Notes
 
 If the application depends on an external component, make sure the required `.jar` file is correctly installed or included in the project dependencies.
-<img width="400" height="200" alt="Captura de pantalla 2026-03-07 203558" src="https://github.com/user-attachments/assets/3bed42f6-b8bb-49b5-a43c-9eb3300dd6ae" />
+<p align="center">
+  <img width="400" height="200" alt="Captura de pantalla 2026-03-07 203558" src="https://github.com/user-attachments/assets/3bed42f6-b8bb-49b5-a43c-9eb3300dd6ae">
+</p>
 
