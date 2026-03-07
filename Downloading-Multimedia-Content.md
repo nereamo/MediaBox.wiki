@@ -63,10 +63,6 @@ If the user only wants the audio track, the following formats can be selected:
 
 After starting the download process (for example selecting **1080p video**), the application displays a **progress bar** indicating the download status.
 
-> **Note**  
-> During testing, the progress bar may occasionally display visual glitches or behave inconsistently.  
-> However, the download process itself continues and completes correctly.
-
 ---
 
 ## File appearing in the library
