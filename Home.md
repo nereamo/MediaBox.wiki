@@ -1,4 +1,4 @@
-# User Manual – [Application Name]
+# User Manual – **MediaBox**
 
 This wiki provides a complete user guide for the application.
 
