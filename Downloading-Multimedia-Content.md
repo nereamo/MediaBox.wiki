@@ -1,5 +1,9 @@
 # Downloading Multimedia Content
 
+<p align="center">
+<img src="images/download-process.png" width="700">
+</p>
+
 The process of downloading multimedia content in **MediaBox** is similar to a typical download workflow, but it includes additional configuration options and customization features.
 
 ---
