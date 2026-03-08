@@ -1,7 +1,7 @@
 # Preferences
 
 <p align="center">
-<img src="images/preferences.png" width="700">
+<img width="552" alt="image" src="https://github.com/user-attachments/assets/e93b16c3-af77-44c4-8e17-647b998109bf" />
 </p>
 
 The **Preferences** section in MediaBox allows users to configure several application settings.  
@@ -38,13 +38,11 @@ This can be useful when controlling bandwidth usage during downloads.
 
 ### Temporary Files Directory
 
-Although the main download folder is not configured directly in the preferences panel, the application allows users to specify the **directory used for temporary files**.
+The application allows users to specify the **directory used for temporary files**.
 
 ### Download Directory
 
 The location where downloaded files are saved is selected using a **button on the right side of the main interface**.
-
-According to the source, this button is not clearly labeled, which may make it slightly difficult for users to identify its purpose.
 
 ### Playlist Creation (.m3u)
 
