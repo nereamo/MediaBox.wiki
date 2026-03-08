@@ -29,11 +29,11 @@ It provides tools to download content, manage a local media library and interact
 ## Contents
 
 - [Installation](https://github.com/nereamo/MediaBox/wiki/02-Intallation)
-- [Getting Started](Getting-Started)
-- [Login](Login)
-- [Downloading Media](Downloading-Media)
-- [Library Management](Library-Management)
-- [Cloud Features](Cloud-Features)
-- [Preferences](Preferences)
+- [Getting Started](https://github.com/nereamo/MediaBox/wiki/03-Getting-Started)
+- [Login](https://github.com/nereamo/MediaBox/wiki/04-Login)
+- [Downloading Media](https://github.com/nereamo/MediaBox/wiki/05-Downloading-Multimedia-Content)
+- [Library Management](https://github.com/nereamo/MediaBox/wiki/06-Library-Management)
+- [Cloud Features](https://github.com/nereamo/MediaBox/wiki/07-Cloud-Features)
+- [Preferences](https://github.com/nereamo/MediaBox/wiki/08-Preferences)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
