@@ -35,5 +35,4 @@ It provides tools to download content, manage a local media library and interact
 - [Library Management](https://github.com/nereamo/MediaBox/wiki/06-Library-Management)
 - [Cloud Features](https://github.com/nereamo/MediaBox/wiki/07-Cloud-Features)
 - [Preferences](https://github.com/nereamo/MediaBox/wiki/08-Preferences)
-- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
