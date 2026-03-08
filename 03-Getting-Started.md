@@ -29,8 +29,10 @@ The login interface includes:
 - A main **Login button** with a hover animation and the text **"login user"**
 
 <p align="center">
-<img src="images/login.png" width="600">
+<img width="322"  alt="Captura de pantalla 2026-03-08 192538" src="https://github.com/user-attachments/assets/e0d4bc9e-21cb-472f-b2ec-9aa825cb8913" />
 </p>
+
+
 
 ---
 
@@ -49,7 +51,7 @@ When the playlist option is enabled, the application creates an **.m3u playlist 
 After configuring the options, click **Save** to apply the changes.
 
 <p align="center">
-<img src="images/preferences.png" width="600">
+<img width="356" alt="Captura de pantalla 2026-03-08 192720" src="https://github.com/user-attachments/assets/b3a9797e-a6ee-4c70-926e-ff5084e9272e" />
 </p>
 
 ---
@@ -80,7 +82,7 @@ Available quality options:
 During the download process, a **progress bar** indicates the download status.
 
 <p align="center">
-<img src="images/download.png" width="650">
+<img width="359" alt="Captura de pantalla 2026-03-08 192828" src="https://github.com/user-attachments/assets/905f9e33-1a4a-4976-87af-fb243280ad71" />
 </p>
 
 ---
@@ -95,7 +97,7 @@ To quickly access the latest downloaded file, press the **Open Last** button.
 This will open the most recent download immediately.
 
 <p align="center">
-<img src="images/library.png" width="650">
+<img width="521" alt="Captura de pantalla 2026-03-08 192935" src="https://github.com/user-attachments/assets/bb6c2af6-3ce8-415f-9273-d03313b16f60" />
 </p>
 
 ---
@@ -117,7 +119,3 @@ To upload a file:
 3. Confirm the upload
 
 Once uploaded, the file will appear immediately in the resource list, typically under the **Both** category.
-
-<p align="center">
-<img src="images/cloud.png" width="650">
-</p>
