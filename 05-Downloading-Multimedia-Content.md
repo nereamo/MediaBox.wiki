@@ -1,7 +1,7 @@
 # Downloading Multimedia Content
 
 <p align="center">
-<img src="images/download-process.png" width="700">
+<img width="354" alt="image" src="https://github.com/user-attachments/assets/5a17f493-a0e1-4124-90f0-6813907b8859" />
 </p>
 
 The process of downloading multimedia content in **MediaBox** is similar to a typical download workflow, but it includes additional configuration options and customization features.
@@ -17,6 +17,10 @@ To do this:
 1. Click the **folder selection button** located on the right side of the interface.
 2. Choose the destination folder on your computer.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e9bc0f83-0932-42dc-a9cb-b2412344c037" width="600" alt="Download animation">
+</p>
+
 MediaBox uses **YT-Dlp** as the download engine.  
 This tool is located automatically through the **Preferences menu** if it has been configured correctly.
 
@@ -29,6 +33,10 @@ This tool is located automatically through the **Preferences menu** if it has be
 First, locate the video or multimedia resource you want to download.
 
 Copy the URL of the resource and paste it into the application input field.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/61b622d0-84bf-4837-ad7b-bec95ef49ebb" width="600" alt="Download animation">
+</p>
 
 ---
 
