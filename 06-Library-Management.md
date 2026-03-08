@@ -1,7 +1,7 @@
 # Library Management
 
 <p align="center">
-<img src="images/library-view.png" width="750">
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/4a11d07c-69cc-4857-8b2b-20fc7485773c" />
 </p>
 
 The MediaBox library allows users to visualize and organize multimedia resources.  
@@ -34,6 +34,10 @@ This structure allows the application to clearly separate:
 - Cloud resources
 - Local resources
 - Shared resources between both environments
+
+<p align="center">
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/f00b410a-4a58-4478-8eef-d0f87fe97ad3" />
+</p>
 
 ### Playlist organization
 
