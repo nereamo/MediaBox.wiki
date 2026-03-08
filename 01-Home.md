@@ -28,7 +28,7 @@ It provides tools to download content, manage a local media library and interact
 
 ## Contents
 
-- [02 Installation](02-Installation)
+- [Installation](https://github.com/nereamo/MediaBox/wiki/02-Intallation)
 - [Getting Started](Getting-Started)
 - [Login](Login)
 - [Downloading Media](Downloading-Media)
