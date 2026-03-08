@@ -41,10 +41,6 @@ The interface organizes files into several categories, such as:
 - **both** (resources available both locally and in the cloud)
 - Local download folders such as **yt-dlp download**
 
-<p align="center">
-<img src="images/cloud-library.png" width="750">
-</p>
-
 This categorization helps users easily identify where each resource is stored.
 
 ---
