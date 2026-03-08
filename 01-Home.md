@@ -28,7 +28,7 @@ It provides tools to download content, manage a local media library and interact
 
 ## Contents
 
-- [Installation](Installation)
+- [Installation](01 Installation)
 - [Getting Started](Getting-Started)
 - [Login](Login)
 - [Downloading Media](Downloading-Media)
