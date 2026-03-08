@@ -55,4 +55,5 @@ This button appears next to the **About button**.
 When the user presses **Exit**, the application closes and the session ends.
 
 At startup, the interface also displays a message indicating that the session is currently closed.
-<img width="835" height="867" alt="Captura de pantalla 2026-03-07 211745" src="https://github.com/user-attachments/assets/6b885d31-e78d-4fe7-8833-55db70a508c1" />
+
+![Animation](https://github.com/user-attachments/assets/59da507a-29e2-42cb-97f8-dbe67a8c88c6)
