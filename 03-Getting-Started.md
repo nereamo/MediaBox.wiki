@@ -19,14 +19,13 @@ When the application starts, the login screen is displayed.
 
 Users must enter:
 
-- **Username**
-- **Password**
+- **With Google**
+- **Guest Mode**
 
 The login interface includes:
 
-- An icon to **show or hide the password**
-- A **Remember me** option to store the username
-- A main **Login button** with a hover animation and the text **"login user"**
+- A button **Sign in with Google**
+- A button **Guest Mode**
 
 <p align="center">
 <img width="926" height="700" alt="image" src="https://github.com/user-attachments/assets/cbb14a40-ff66-4e4b-b231-aca9714b3624" />
@@ -99,23 +98,3 @@ This will open the most recent download immediately.
 <p align="center">
 <img width="521" alt="Captura de pantalla 2026-03-08 192935" src="https://github.com/user-attachments/assets/bb6c2af6-3ce8-415f-9273-d03313b16f60" />
 </p>
-
----
-
-## 5. Upload or download files from the cloud
-
-When the main screen loads, the application automatically **scans cloud resources** and categorizes them.
-
-Typical categories include:
-
-- **Available**
-- **Both**
-- Local download folders (for example *yt-dlp downloads*)
-
-To upload a file:
-
-1. Click the **Upload** button
-2. Select a file from your computer
-3. Confirm the upload
-
-Once uploaded, the file will appear immediately in the resource list, typically under the **Both** category.
