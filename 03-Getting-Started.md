@@ -29,7 +29,7 @@ The login interface includes:
 - A main **Login button** with a hover animation and the text **"login user"**
 
 <p align="center">
-<img width="322"  alt="Captura de pantalla 2026-03-08 192538" src="https://github.com/user-attachments/assets/e0d4bc9e-21cb-472f-b2ec-9aa825cb8913" />
+<img width="926" height="700" alt="image" src="https://github.com/user-attachments/assets/cbb14a40-ff66-4e4b-b231-aca9714b3624" />
 </p>
 
 
