@@ -8,43 +8,36 @@ This section explains how the authentication system works in the **MediaBox** ap
 
 When the application starts, the login screen is displayed.
 
-Instead of requesting an email address, the interface requires the user to enter:
+MediaBox provides two ways to access the application:
 
-- **Username**
-- **Password**
+- **Sign in with Google**: Allows users to authenticate using their Google account.
+- **Continue as Guest**: Allows users to access the application without signing in with a Google account.
 
-The password field includes icons that allow users to:
+The login interface does not require users to manually enter a username, email address, or password.
 
-- Show the password
-- Hide the password
+### Sign in with Google
 
-### Login button
+The application includes a Google sign-in button that allows users to authenticate through their Google account.
 
-To execute the login process, the interface does not use a traditional text button.
+When the user selects this option::
 
-Instead, it provides an **icon of a person inside a circle** that acts as the login button.
-
-When the user hovers the mouse over this icon:
-
-- A visual hover effect is triggered
-- A tooltip appears displaying the text **"login user"**
-
-After clicking the icon and completing authentication successfully, the application automatically opens the **main application screen**.
+- The default web browser opens.
+- The user completes the Google authentication process.
+- Once authentication is successful, the application opens the main application screen.
 
 ---
 
-## Remember Me
+### Continue as Guest
 
-The application includes a **Remember me** option that allows the user to save their login information on the current device.
+Users can also access MediaBox as guests without linking a Google account.
 
-When this option is enabled:
+This option provides an alternative for users who want to try the application without signing in.
 
-- The application remembers the user
-- The login process becomes faster on subsequent launches
+After selecting the guest option, the application opens the main application screen.
 
 ---
 
-## Exit / Closing the Application
+### Exit / Closing the Application
 
 Unlike many applications, MediaBox does not include a traditional **Logout option** in a menu such as *File → Logout*.
 
@@ -56,4 +49,5 @@ When the user presses **Exit**, the application closes and the session ends.
 
 At startup, the interface also displays a message indicating that the session is currently closed.
 
-![Animation](https://github.com/user-attachments/assets/59da507a-29e2-42cb-97f8-dbe67a8c88c6)
+<img width="426" height="240" alt="Login_Logout" src="https://github.com/user-attachments/assets/25f5c289-b11a-4e2c-a4c2-4c59dd8b814c" />
+
